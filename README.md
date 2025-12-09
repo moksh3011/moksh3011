@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Moksha 👋
 
-<!--
-**moksh3011/moksh3011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓BCA Final year student
+💻Apiring Backend Developer (Java)
 
-Here are some ideas to get you started:
+## 🧰 Skills
+- **Languages:** Java, Python(learning)
+- **Database**  MySQL, PostgreSQL (learning)
+- **Tools** Maven, Git, GitHub
+  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👷‍♀️ Projects
+- **Student Management System ( Java + TXT)**
+  A basic students records manager using OOP and file handling.
+  🚧 Upgrading the Student Manager project to a PostgreSQL-backed version.
+  
+
+## 🌱 I’m currently learning ...
+- REST API development
+- Spring Boot
+  
+
+## 📫 How to reach me 
+-  Email: mokshababerwal@gamil.com 📧 
